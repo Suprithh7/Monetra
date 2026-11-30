@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@monetra/shared": ["packages/shared/index.js"],
+      "@monetra/ledger-core": ["packages/ledger-core/index.js"]
+    }
+  },
+  "include": ["**/*.js"],
+  "exclude": ["node_modules", "apps/web"]
+}
